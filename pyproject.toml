@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "moderator-bus"
+version = "0.1.0"
+description = "Isolated Multi-Agent Debate Protocol — star-topology moderator-gated deliberation with enforced information-flow isolation"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [{name = "Bangjie Wang", email = "wbj0256@163.com"}]
+urls = {Repository = "https://github.com/wbj0256/isolated-debate-engine"}
+keywords = ["multi-agent", "debate", "deliberation", "protocol", "LLM", "isolation", "moderator", "star-topology"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0", "pytest-cov"]
+experiments = ["openai>=1.0"]
+
+[tool.setuptools.packages.find]
+include = ["moderator_bus*"]
